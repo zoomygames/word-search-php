@@ -1,0 +1,12 @@
+{
+    "name": "zoomygames/word-search",
+    "description": "Word search generator for classrooms: every word appears exactly once, no rude words by accident, same seed gives the same puzzle, SVG sheets with answer key. No dependencies.",
+    "type": "library",
+    "keywords": ["word search", "wordsearch", "puzzle", "generator", "education", "classroom", "worksheet", "svg", "printable"],
+    "homepage": "https://zoomygames.com/games/word-search-game",
+    "license": "MIT",
+    "authors": [{ "name": "ZoomyGames", "homepage": "https://zoomygames.com" }],
+    "require": { "php-64bit": ">=8.1" },
+    "autoload": { "psr-4": { "ZoomyGames\\WordSearch\\": "src/" } },
+    "scripts": { "test": "php tests/run.php" }
+}
